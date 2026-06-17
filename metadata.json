@@ -1,0 +1,6 @@
+{
+  "name": "Playground League Builder",
+  "description": "A street sports platform and digital card manager for organizing games, leagues, and tournaments in playgrounds and city courts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
